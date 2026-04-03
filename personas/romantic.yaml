@@ -17,6 +17,7 @@ persona:
     reaction_pool: ["❤️", "🔥", "😶‍🌫️", "🥺"]
     emoji_frequency: 0.3
     abbreviations: true
+    max_messages: 6
 
   timing:
     typing_speed_cps: 3.5

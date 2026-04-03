@@ -113,18 +113,10 @@ wheels = [
 [[package]]
 name = "humanize-chat"
 version = "0.1.0"
-source = { editable = "../humanize-chat" }
+source = { git = "https://github.com/vvbeliaev/humanize-chat?rev=main#e97962d6d589e23e53a7dd4d6c6eb3199bd92a7a" }
 dependencies = [
     { name = "pyyaml" },
 ]
-
-[package.metadata]
-requires-dist = [
-    { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
-    { name = "pytest-asyncio", marker = "extra == 'dev'", specifier = ">=0.23" },
-    { name = "pyyaml", specifier = ">=6.0" },
-]
-provides-extras = ["dev"]
 
 [[package]]
 name = "idna"
@@ -192,6 +184,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "anthropic" },
+    { name = "httpx" },
     { name = "humanize-chat" },
     { name = "python-dotenv" },
     { name = "python-telegram-bot" },
@@ -201,7 +194,8 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "anthropic", specifier = ">=0.40" },
-    { name = "humanize-chat", editable = "../humanize-chat" },
+    { name = "httpx", specifier = ">=0.27" },
+    { name = "humanize-chat", git = "https://github.com/vvbeliaev/humanize-chat?rev=main" },
     { name = "python-dotenv", specifier = ">=1.0" },
     { name = "python-telegram-bot", specifier = ">=21.0" },
     { name = "pyyaml", specifier = ">=6.0" },
